@@ -1,14 +1,14 @@
 name: 🐛 Bug
 description: Report something in the homelab that's broken or behaving wrong.
-title: "[bug]: "
-labels: ["bug"]
 type: Bug
 body:
 - type: markdown
   attributes:
     value: |
       Thanks for filing a bug. Fill in what you can — a clear "what happened vs.
-      what you expected" plus the steps to reproduce get it fixed fastest.
+      what you expected" plus the steps to reproduce get it fixed fastest. Once Dr K adds
+      `agent`, the debug agent looks into it, in the code and the live homelab, and reports
+      here.
 - type: checkboxes
   id: search
   attributes:

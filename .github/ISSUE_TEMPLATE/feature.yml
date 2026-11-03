@@ -1,6 +1,6 @@
 name: ✨ Feature request
 description: Suggest a new capability or an improvement.
-title: "[feature]: "
+# the agent flow reads the Feature type; `enhancement` goes once its gate does too
 labels: ["enhancement"]
 type: Feature
 body:
@@ -8,7 +8,8 @@ body:
   attributes:
     value: |
       Thanks for the idea! Describe the problem you're trying to solve first —
-      that's usually more useful than jumping straight to a specific solution.
+      that's usually more useful than jumping straight to a specific solution. Once Dr K adds
+      `agent`, the spec agent works out the design with him here.
 - type: checkboxes
   id: search
   attributes:
