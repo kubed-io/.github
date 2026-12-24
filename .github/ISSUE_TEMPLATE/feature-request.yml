@@ -1,7 +1,5 @@
 name: ✨ Feature request
 description: Suggest a new capability or an improvement.
-# the agent flow reads the Feature type; `enhancement` goes once its gate does too
-labels: ["enhancement"]
 type: Feature
 body:
 - type: markdown

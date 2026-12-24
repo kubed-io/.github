@@ -2,6 +2,7 @@ name: ❓ Question
 description: Ask an app repo's info agent about the repo and the live homelab.
 title: "[question]: "
 labels: ["question"]
+type: Task
 body:
 - type: markdown
   attributes:
